@@ -34,7 +34,7 @@ export const App = () => {
         <p>© 2026 Elder Studios. Alle Rechte vorbehalten.</p>
 
         <div className="footer-links">
-          <a href="/#about">Über uns</a>
+          <a href="/about">Über uns</a>
           <a href="/shop">Shop</a>
           <a href="/mediennachweise">Mediennachweise</a>
           <a href="/license">Lizenzbedingungen</a>
