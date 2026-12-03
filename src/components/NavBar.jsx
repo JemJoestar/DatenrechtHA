@@ -4,12 +4,12 @@ import { Link } from "react-router";
 export const NavBar = () => {
     return (
         <header className="navbar">
-            <Link to="/" className="logo" aria-label="Flames of Elder – Startseite">
+            <Link to="/DatenrechtHA/" className="logo" aria-label="Flames of Elder – Startseite">
                 FLAMES <span>OF ELDER</span>
             </Link>
 
             <nav className="nav-links" aria-label="Hauptnavigation">
-                <Link to="/">Startseite</Link>
+                <Link to="/DatenrechtHA/">Startseite</Link>
                 <Link to="/about">Über uns</Link>
                 <Link to="/shop">Shop</Link>
             </nav>
