@@ -1,6 +1,6 @@
 import { Home } from "Pages/Home";
 import { NavBar } from "./NavBar";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import { Shop } from "Pages/Shop";
 import { Mediennachweise } from "Pages/Mediennachweise";
 import { Datenschutz } from "Pages/Datenschutz";
@@ -33,17 +33,15 @@ export const App = () => {
 
         <p>© 2026 Elder Studios. Alle Rechte vorbehalten.</p>
 
-        <div className="footer-links">
-          <a href="/about">Über uns</a>
-          <a href="/shop">Shop</a>
-          <a href="/mediennachweise">Mediennachweise</a>
-          <a href="/license">Lizenzbedingungen</a>
-          <a href="/datenschutz">Datenschutz</a>
-          <a href="/contact">Kontact</a>
-          <a href="/impressum">Impressum</a>
-
-          <a href="/#home">Nach oben</a>
-        </div>
+        <nav className="footer-links">
+          <Link to="/about">Über uns</Link>
+          <Link to="/shop">Shop</Link>
+          <Link to="/mediennachweise">Mediennachweise</Link>
+          <Link to="/license">Lizenzbedingungen</Link>
+          <Link to="/datenschutz">Datenschutz</Link>
+          <Link to="/contact">Kontact</Link>
+          <Link to="/impressum">Impressum</Link>
+        </nav>
       </footer>
     </BrowserRouter>
   );
