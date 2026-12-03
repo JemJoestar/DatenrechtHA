@@ -1,0 +1,5 @@
+export const MAIN_BLUE = "#101827"
+export const SECONDARY_BLUE = "#243B5A"
+export const LIGHT_BLUE = "#91B8DF"
+export const SILVER = "#C5CEDB"
+export const MAIN_WHITE = "#F1F3F6"
