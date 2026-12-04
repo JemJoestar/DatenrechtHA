@@ -1,26 +1,41 @@
 import { plans } from "assets/PlanCardsInfo";
-import { Link } from "react-router-dom";
+import { PlanCard } from "components/PlanCard";
+import { PurchaseMenu } from "components/PurchaseMenu";
+import { useState } from "react";
 
 export const Shop = () => {
-    const comparison = [
-        ["Erste Spielregion", true, true, true, true],
-        ["Alle Spielregionen", false, true, true, true],
-        ["PvE und PvP", false, true, true, true],
-        ["Teilnahme an Events", false, true, true, true],
-        ["Exklusiver Status", false, false, true, true],
-        ["Monatliche Spielwährung", "–", "–", "1 Mio.", "3 Mio."],
-        ["Beschleunigte Entwicklung", "–", "–", "30 %", "60 %"],
-        ["Besondere Event-Haustiere", false, false, false, true],
-        ["Besondere Premium-Gegenstände", false, false, false, true]
-    ];
+  const comparison = [
+    ["Erste Spielregion", true, true, true, true],
+    ["Alle Spielregionen", false, true, true, true],
+    ["PvE und PvP", false, true, true, true],
+    ["Teilnahme an Events", false, true, true, true],
+    ["Exklusiver Status", false, false, true, true],
+    ["Monatliche Spielwährung", "–", "–", "1 Mio.", "3 Mio."],
+    ["Beschleunigte Entwicklung", "–", "–", "30 %", "60 %"],
+    ["Besondere Event-Haustiere", false, false, false, true],
+    ["Besondere Premium-Gegenstände", false, false, false, true]
+  ];
+  function renderValue(value) {
+    if (value === true) return <span className="comparison-check">✓</span>;
+    if (value === false) return <span className="comparison-no">—</span>;
+    return value;
+  }
 
-    function renderValue(value) {
-        if (value === true) return <span className="comparison-check">✓</span>;
-        if (value === false) return <span className="comparison-no">—</span>;
-        return value;
-    }
+  const [selectedPlan, setSelectedPlan] = useState(null);
+  const [purchaseComplete, setPurchaseComplete] = useState(false);
 
-    return (
+  function handlePurchase(plan) {
+    setSelectedPlan(plan);
+    setPurchaseComplete(false);
+  }
+
+  function closePurchase() {
+    setSelectedPlan(null);
+    setPurchaseComplete(false);
+  }
+
+
+  return (
     <main className="shop-page">
       <section className="shop-hero">
         <p className="section-subtitle">FLAMES OF ELDER</p>
@@ -34,41 +49,7 @@ export const Shop = () => {
       <section className="shop-plans">
         <div className="shop-plans-grid">
           {plans.map((plan) => (
-            <article
-              className={`shop-plan-card ${plan.featured ? "featured" : ""}`}
-              key={plan.name}
-            >
-              {plan.featured && (
-                <span className="plan-badge">BELIEBT</span>
-              )}
-
-              <h2>{plan.name}</h2>
-              <p className="shop-plan-description">
-                {plan.description}
-              </p>
-
-              <div className="shop-plan-price">
-                {plan.price}
-                {plan.name !== "Lite" && (
-                  <span> / Monat</span>
-                )}
-              </div>
-
-              <ul>
-                {plan.features.map((feature) => (
-                  <li key={feature}>{feature}</li>
-                ))}
-              </ul>
-
-              <Link
-                to="/#subscriptions"
-                className="plan-button"
-              >
-                {plan.name === "Lite"
-                  ? "Kostenlos spielen"
-                  : "Abonnieren"}
-              </Link>
-            </article>
+            <PlanCard key={plan.name} {...plan} onSelect={handlePurchase} />
           ))}
         </div>
       </section>
@@ -120,6 +101,7 @@ export const Shop = () => {
           Verlängerung.
         </p>
       </section>
+      {selectedPlan && <PurchaseMenu closePurchase={closePurchase} selectedPlan={selectedPlan} purchaseComplete={purchaseComplete} setPurchaseComplete={setPurchaseComplete} />}
     </main>
   );
 }
