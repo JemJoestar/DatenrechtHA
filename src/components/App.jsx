@@ -19,13 +19,13 @@ export const App = () => {
 
       <Routes>
         <Route path="/DatenrechtHA" element={<Home />} />
-        <Route path="/shop" element={<Shop />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/license" element={<License />} />
-        <Route path="/mediennachweise" element={<Mediennachweise />} />
-        <Route path="/datenschutz" element={<Datenschutz />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/impressum" element={<Impressum />} />
+        <Route path="/DatenrechtHA/shop" element={<Shop />} />
+        <Route path="/DatenrechtHA/about" element={<About />} />
+        <Route path="/DatenrechtHA/license" element={<License />} />
+        <Route path="/DatenrechtHA/mediennachweise" element={<Mediennachweise />} />
+        <Route path="/DatenrechtHA/datenschutz" element={<Datenschutz />} />
+        <Route path="/DatenrechtHA/contact" element={<Contact />} />
+        <Route path="/DatenrechtHA/impressum" element={<Impressum />} />
       </Routes>
 
       <footer className="footer">
@@ -34,13 +34,13 @@ export const App = () => {
         <p>© 2026 Elder Studios. Alle Rechte vorbehalten.</p>
 
         <nav className="footer-links">
-          <Link to="/about">Über uns</Link>
-          <Link to="/shop">Shop</Link>
-          <Link to="/mediennachweise">Mediennachweise</Link>
-          <Link to="/license">Lizenzbedingungen</Link>
-          <Link to="/datenschutz">Datenschutz</Link>
-          <Link to="/contact">Kontact</Link>
-          <Link to="/impressum">Impressum</Link>
+          <Link to="/DatenrechtHA/about">Über uns</Link>
+          <Link to="/DatenrechtHA/shop">Shop</Link>
+          <Link to="/DatenrechtHA/mediennachweise">Mediennachweise</Link>
+          <Link to="/DatenrechtHA/license">Lizenzbedingungen</Link>
+          <Link to="/DatenrechtHA/datenschutz">Datenschutz</Link>
+          <Link to="/DatenrechtHA/contact">Kontact</Link>
+          <Link to="/DatenrechtHA/impressum">Impressum</Link>
         </nav>
       </footer>
     </BrowserRouter>

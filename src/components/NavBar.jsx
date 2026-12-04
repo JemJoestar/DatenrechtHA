@@ -10,8 +10,8 @@ export const NavBar = () => {
 
             <nav className="nav-links" aria-label="Hauptnavigation">
                 <Link to="/DatenrechtHA/">Startseite</Link>
-                <Link to="/about">Über uns</Link>
-                <Link to="/shop">Shop</Link>
+                <Link to="/DatenrechtHA/about">Über uns</Link>
+                <Link to="/DatenrechtHA/shop">Shop</Link>
             </nav>
 
             <Link to="/shop" className="nav-button">
