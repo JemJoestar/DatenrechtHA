@@ -14,7 +14,7 @@ export const NavBar = () => {
                 <Link to="/DatenrechtHA/shop">Shop</Link>
             </nav>
 
-            <Link to="/shop" className="nav-button">
+            <Link to="/DatenrechtHA/shop" className="nav-button">
                 Abenteuer beginnen
             </Link>
         </header>
