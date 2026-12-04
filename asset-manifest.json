@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/DatenrechtHA/static/css/main.258a15e4.css",
-    "main.js": "/DatenrechtHA/static/js/main.8269d4f3.js",
+    "main.js": "/DatenrechtHA/static/js/main.da962d3d.js",
     "static/media/A_fantasy_environment_custom_map_in_Unreal_Engine_5.mp4": "/DatenrechtHA/static/media/A_fantasy_environment_custom_map_in_Unreal_Engine_5.9b8d63d0ac1f64fe24d3.mp4",
     "static/media/Sound.wav": "/DatenrechtHA/static/media/Sound.30bda8eb872981ef4a1d.wav",
     "static/media/bildmarke.png": "/DatenrechtHA/static/media/bildmarke.204124362e46618a84fa.png",
     "index.html": "/DatenrechtHA/index.html",
     "main.258a15e4.css.map": "/DatenrechtHA/static/css/main.258a15e4.css.map",
-    "main.8269d4f3.js.map": "/DatenrechtHA/static/js/main.8269d4f3.js.map"
+    "main.da962d3d.js.map": "/DatenrechtHA/static/js/main.da962d3d.js.map"
   },
   "entrypoints": [
     "static/css/main.258a15e4.css",
-    "static/js/main.8269d4f3.js"
+    "static/js/main.da962d3d.js"
   ]
 }
